@@ -1,5 +1,7 @@
 # Reindeer
 
+<img width="591" height="317" alt="Screenshot 2026-12-06 121538" src="https://github.com/user-attachments/assets/b3fedb76-41f5-42fc-a5df-bbe5e6939c4a" />
+
 ## Description
 
 Stranded on an asteroid that reins deer, you can only hope to survive by cooking the deer to keep your hunger up or selling the deer for money to spice up your home!
